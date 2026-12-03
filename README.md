@@ -2,7 +2,8 @@
 
 Integrated Semester Project (DBMS, EDA & DV, FSD I) – Group G13, MIT Vishwaprayag University, Solapur
 
-Live website: https://YOUR-USERNAME.github.io/retailpulse/
+Live website: https://dangerafa114-cmyk.github.io/retailpulse/
+
 
 ## Team
 | Name | PRN |
